@@ -1,7 +1,7 @@
 Welcome to the jiny-android wiki!
 
 # Integration
-* Add below line to ‘dependencies’ section of your app build.gradle.
+* Add below line to ‘dependencies’ section of your app's build.gradle or import the jsdk-release.aar into the project.
 
     `compile jiny.thinsdk.android.snapshot:merchantsdk:x.x.x`
 
