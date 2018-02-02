@@ -30,7 +30,7 @@ Welcome to the jiny-android wiki!
   > [language] is the default language(audio/text) of the jiny interface.
      1. Current language support is for Hindi,English. Different languages can be added.
 
-     2. If it is not set initially then user will be prompted to select a language when the app is opened for the first time else it will be "hindi" or "english" based upon the value given to [lanaguage] variable.
+     2. If it is not set initially then user will be prompted to select a language when the app is opened for the first time else it will be "hindi" or "english" based upon the value given to [language] variable.
 
   > [default status] values can be "on" or "off". If it is "off" then user will be prompted to whether he/she wants to use jiny's audio visual experience. If it is "on" then user will be directly asked the about his/her intention through Jiny Audio Visual Interface.
 
