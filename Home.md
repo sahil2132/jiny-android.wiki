@@ -9,17 +9,17 @@ Welcome to the jiny-android wiki!
 
 * Add the following dependencies in build.gradle file of your application.
 
-   `compile 'org.projectlombok:lombok:1.16.18'`
+   compile 'org.projectlombok:lombok:1.16.18'
 
-   `compile group:'com.fasterxml.jackson.core',name:'jackson-databind',version:'2.5.3'`
+   compile group:'com.fasterxml.jackson.core',name:'jackson-databind',version:'2.5.3'
 
-   `compile 'com.android.volley:volley:1.0.0'`
+   compile 'com.android.volley:volley:1.0.0'
 
-   `compile 'com.facebook.rebound:rebound:0.3.8'`
+   compile 'com.facebook.rebound:rebound:0.3.8'
 
-   `compile 'com.android.support:recyclerview-v7:26.1.0'`
+   compile 'com.android.support:recyclerview-v7:26.1.0'
 
-   `compile 'com.squareup:otto:1.3.8'`
+   compile 'com.squareup:otto:1.3.8'
 
 * Add the below line to the onCreate method of your Main Application class.
 
