@@ -42,7 +42,7 @@ Welcome to the jiny-android wiki!
 
         Jiny.onWindowRendered(this,jinyView);
 
-  Also add the following lines of code to onCreateView and onResume methods of every fragment class.
+  Also add the following lines of code to onResume methods of every fragment class.
         
         JinyView jinyView = new JinyViewBuilder()
              .setView(getActivity().getWindow().getDecorView())
@@ -55,7 +55,7 @@ Welcome to the jiny-android wiki!
 
     2. Jiny.onWindowRendered should be added to OnPostExecute Method of AsyncTask or to onResponse Method of Volley
 
-* Add the below line to onDestroy and onStop of every Activity class.
+* Add the below line to onStop of every Activity class.
 
         Jiny.onViewDestroyed()
 
