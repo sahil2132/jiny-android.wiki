@@ -6,6 +6,15 @@ Welcome to the jiny-android wiki!
     `compile jiny.thinsdk.android.snapshot:merchantsdk:x.x.x`
 
   x.x.x must be replaced by the latest and compatible version of the SDK as mentioned in release notes.
+
+* Add the following dependencies in build.gradle file of your application.
+   `compile 'org.projectlombok:lombok:1.16.18'`
+   `compile group: 'com.fasterxml.jackson.core', name: 'jackson-databind', version: '2.5.3'`
+   `compile 'com.android.volley:volley:1.0.0'`
+   `compile 'com.facebook.rebound:rebound:0.3.8'`
+   `compile 'com.android.support:recyclerview-v7:26.1.0'`
+   `compile 'com.squareup:otto:1.3.8'`
+
 * Add the below line to the onCreate method of your Main Application class.
 
       try{
@@ -57,10 +66,10 @@ Welcome to the jiny-android wiki!
 
 * Add the below line to onStop of every Activity class.
 
-        Jiny.onViewDestroyed()
+        Jiny.onViewDestroyed();
 
 * Implement the following code when the application is getting destroyed/closed.
 
-       Jiny.endSession()
+       Jiny.endSession();
 
      This will clear the Jiny Cache
