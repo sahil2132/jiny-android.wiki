@@ -8,9 +8,10 @@ Welcome to the jiny-android wiki!
   x.x.x must be replaced by the latest and compatible version of the SDK as mentioned in release notes.
 
 * Add the following dependencies in build.gradle file of your application.
+
    `compile 'org.projectlombok:lombok:1.16.18'`
 
-   `compile group: 'com.fasterxml.jackson.core', name: 'jackson-databind', version: '2.5.3'`
+   `compile group:'com.fasterxml.jackson.core',name:'jackson-databind',version:'2.5.3'`
 
    `compile 'com.android.volley:volley:1.0.0'`
 
